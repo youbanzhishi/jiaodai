@@ -16,7 +16,6 @@
 //! - Phase 12: Agent Action Protocol
 
 use axum::{
-
     extract::{ws::Message, Path, State, WebSocketUpgrade},
     response::{Html, IntoResponse},
     routing::{get, post},
@@ -757,7 +756,6 @@ async fn agent_discovery() -> Json<Value> {
         }
     }))
 }
-
 
 // ===== Web UI page handlers =====
 

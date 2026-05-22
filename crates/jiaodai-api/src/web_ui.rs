@@ -112,7 +112,9 @@ fn title_to_active(title: &str) -> &str {
 
 /// Dashboard页面
 pub fn dashboard_page() -> String {
-    page_shell("Dashboard", r##"
+    page_shell(
+        "Dashboard",
+        r##"
         <h1 style="margin-bottom:1.5rem;font-size:1.5rem">🧡 Jiaodai Dashboard</h1>
         <div class="stats-grid" x-data="dashboardData()" x-init="load()">
             <div class="stat">
@@ -158,12 +160,15 @@ pub fn dashboard_page() -> String {
             }
         }
         </script>
-    "##)
+    "##,
+    )
 }
 
 /// Seals管理页面
 pub fn seals_page() -> String {
-    page_shell("Seals", r##"
+    page_shell(
+        "Seals",
+        r##"
         <h1 style="margin-bottom:1.5rem;font-size:1.5rem">🔐 Sealed Tapes</h1>
         <div class="card">
             <h2>Create New Seal</h2>
@@ -241,12 +246,15 @@ pub fn seals_page() -> String {
             }
         }
         </script>
-    "##)
+    "##,
+    )
 }
 
 /// Unseal页面
 pub fn unseal_page() -> String {
-    page_shell("Unseal", r##"
+    page_shell(
+        "Unseal",
+        r##"
         <h1 style="margin-bottom:1.5rem;font-size:1.5rem">🔓 Unseal Tape</h1>
         <div class="card" x-data="unsealForm()">
             <h2>Enter Tape ID</h2>
@@ -300,12 +308,15 @@ pub fn unseal_page() -> String {
             }
         }
         </script>
-    "##)
+    "##,
+    )
 }
 
 /// Time Capsule页面
 pub fn capsule_page() -> String {
-    page_shell("Capsule", r##"
+    page_shell(
+        "Capsule",
+        r##"
         <h1 style="margin-bottom:1.5rem;font-size:1.5rem">⏳ Time Capsules</h1>
         <div class="card">
             <h2>Create Time Capsule</h2>
@@ -373,12 +384,15 @@ pub fn capsule_page() -> String {
             }
         }
         </script>
-    "##)
+    "##,
+    )
 }
 
 /// Chain验证页面
 pub fn chain_page() -> String {
-    page_shell("Chain", r##"
+    page_shell(
+        "Chain",
+        r##"
         <h1 style="margin-bottom:1.5rem;font-size:1.5rem">⛓️ Chain Verification</h1>
         <div class="card">
             <h2>Verify On-Chain Proof</h2>
@@ -412,12 +426,15 @@ pub fn chain_page() -> String {
             }
         }
         </script>
-    "##)
+    "##,
+    )
 }
 
 /// Account页面
 pub fn account_page() -> String {
-    page_shell("Account", r##"
+    page_shell(
+        "Account",
+        r##"
         <h1 style="margin-bottom:1.5rem;font-size:1.5rem">👤 Account</h1>
         <div class="card">
             <h2>Login / Register</h2>
@@ -471,5 +488,6 @@ pub fn account_page() -> String {
             }
         }
         </script>
-    "##)
+    "##,
+    )
 }
